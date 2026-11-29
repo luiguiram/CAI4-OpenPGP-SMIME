@@ -1,0 +1,13 @@
+Content-Type: text/plain; charset=UTF-8
+From: Dr. Carlos Mendoza <cmendoza@hospital-us.es>
+To: Dra. Elena Vazquez <evazquez@hospital-us.es>
+Subject: [S/MIME-CORPORATIVO] Autorizacion Quirurgica y Prescripcion Electronica
+
+Estimada Dra. Vázquez,
+
+Por medio del presente mensaje protegido bajo estándar industrial S/MIME (CMS/PKCS#7),
+con certificado X.509v3 emitido por la Autoridad de Certificación del Hospital Universitario,
+se autoriza el protocolo de inmunoterapia personalizada para el expediente EXP-2026-99482.
+
+Firmado digitalmente con garantía de Integridad, Autenticación y No Repudio.
+Dr. Carlos Mendoza (Colegiado N.º 41-09823).

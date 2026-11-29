@@ -1,0 +1,50 @@
+
+[ ca ]
+default_ca = CA_default
+
+[ CA_default ]
+dir               = /home/thespace81/Documentos/SSII/CAI4/ST-3-CAI4/artefactos/lab2_smime/ca_db
+database          = $dir/index.txt
+new_certs_dir     = $dir/newcerts
+certificate       = /home/thespace81/Documentos/SSII/CAI4/ST-3-CAI4/artefactos/lab2_smime/root_ca.crt
+serial            = $dir/serial
+crlnumber         = $dir/crlnumber
+private_key       = /home/thespace81/Documentos/SSII/CAI4/ST-3-CAI4/artefactos/lab2_smime/root_ca.key
+default_days      = 365
+default_crl_days  = 30
+default_md        = sha256
+preserve          = no
+policy            = policy_Loose
+copy_extensions   = copy
+
+[ policy_Loose ]
+countryName             = optional
+stateOrProvinceName     = optional
+organizationName        = optional
+organizationalUnitName  = optional
+commonName              = supplied
+emailAddress            = supplied
+
+[ req ]
+distinguished_name = req_distinguished_name
+x509_extensions = v3_ca
+prompt = no
+
+[ req_distinguished_name ]
+C = ES
+ST = Sevilla
+O = Hospital Universitario US
+CN = Hospital US Corporate Root CA
+
+[ v3_ca ]
+subjectKeyIdentifier = hash
+authorityKeyIdentifier = keyid:always,issuer
+basicConstraints = critical, CA:true
+keyUsage = critical, digitalSignature, cRLSign, keyCertSign
+
+[ smime_ext ]
+basicConstraints = CA:FALSE
+keyUsage = critical, digitalSignature, nonRepudiation, keyEncipherment, dataEncipherment
+extendedKeyUsage = emailProtection
+subjectKeyIdentifier = hash
+authorityKeyIdentifier = keyid,issuer

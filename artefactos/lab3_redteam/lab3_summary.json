@@ -1,0 +1,16 @@
+{
+  "entropy_plaintext_bits_per_byte": 5.3562,
+  "entropy_openpgp_bits_per_byte": 7.7703,
+  "entropy_smime_bits_per_byte": 7.9478,
+  "sensitive_terms_leaked_plaintext": 2,
+  "sensitive_terms_leaked_openpgp": 0,
+  "sensitive_terms_leaked_smime": 0,
+  "wot_spoof_blocked": true,
+  "wot_spoof_stderr": "gpg: 148247897AEFE098: There is no assurance this key belongs to the named user\ngpg: /home/thespace81/Documentos/SSII/CAI4/ST-3-CAI4/artefactos/lab1_openpgp/correo_clinico_confidencial.txt: encryption failed: Unusable public key",
+  "mdc_detected_tampering": true,
+  "mdc_tampering_stderr": "gpg: encrypted with cv25519 key, ID 8C31DDEDE8274B11, created 2026-11-20\n      \"Dra. Elena Vazquez (Laboratorio Genetica) <evazquez@hospital-us.es>\"\ngpg: zlib inflate problem: incorrect data check",
+  "gateway_detected_encrypted_malware": false,
+  "endpoint_clamav_hook_detected_malware": true,
+  "detection_engine": "ClamAV-Compatible Post-Decryption Hook (SHA-256 + Signature Engine)",
+  "quarantine_log": "[ALERTA CLAMAV-HOOK] Malware detectado tras descifrado OpenPGP!\n  Archivo: adjunto_descifrado_endpoint.bin\n  Firma: Win.Test.EICAR_HDB-1 (SHA-256: 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f)\n  Acción: BLOQUEADO Y MOVIDO A CUARENTENA antes de ejecución por el cliente de correo."
+}

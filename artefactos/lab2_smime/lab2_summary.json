@@ -1,0 +1,12 @@
+{
+  "t_pki_setup_ms": 549.29,
+  "t_sign_encrypt_ms": 10.1,
+  "t_decrypt_verify_ms": 10.24,
+  "plaintext_size_bytes": 660,
+  "signed_mime_size_bytes": 3909,
+  "enveloped_mime_size_bytes": 6386,
+  "integrity_verified": true,
+  "crl_revocation_blocked": true,
+  "crl_error_message": "CMS Verification failure\n8010018A897F0000:error:17000064:CMS routines:cms_signerinfo_verify_cert:certificate verify error:crypto/cms/cms_smime.c:329:Verify error: certificate revoked",
+  "cms_asn1_excerpt": "CMS_ContentInfo: \n  contentType: pkcs7-envelopedData (1.2.840.113549.1.7.3)\n  d.envelopedData: \n    version: 0\n    originatorInfo: <ABSENT>\n    recipientInfos:\n      d.ktri: \n        version: 0\n        d.issuerAndSerialNumber: \n          issuer:           C=ES, ST=Sevilla, O=Hospital Universitario US, CN=Hospital US Corporate Root CA\n          serialNumber: 4097\n        keyEncryptionAlgorithm: \n          algorithm: rsaEncryption (1.2.840.113549.1.1.1)\n          parameter: NULL\n        encryptedKey: \n          0000 - 20 a7 b3 35 b1 58 60 01-c0 21 ae fd a1 f6 47    ..5.X`..!....G\n          000f - ea 38 c5 95 90 fd 62 a9-ef 19 51 70 c1 e1 b8   .8....b...Qp...\n          001e - 14 d9 6d 32 ae 11 1f 79-dd 27 20 81 af 26 79   ..m2...y.' ..&y\n          002d - 86 bf 22 33 84 aa ee a7-0b 55 18 b7 32 6c d6   ..\"3.....U..2l.\n          003c - 58 a0 46 0c 5f 1b de d0-f3 82 23 45 f6 30 5d   X.F._.....#E.0]\n          004b - 85 38 c4 cc e4 91 32 48-a0 b9 2c 62 0c 86 17   .8....2H..,b...\n          005a - 91 49 24 11 45 7e c9 4d-50 27 5d 5b a5 f9 e7   .I$.E~.MP'][...\n          0069 - aa 8f 79 ea 21 a6 3c 18-08 0f 3a ae 3d 72 c9   ..y.!.<...:.=r.\n          0078 - d4 e3 e4 e1 79 c2 82 0b-9d 91 2e 59 bc 13 a7   ....y......Y...\n          0087 - 3a 19 e1 c2 98 9d a8 48-3a 83 50 04 12 87 c0   :......H:.P....\n          0096 - 4e 8c 3a b5 fa 02 55 1e-6d d9 0a 90 5c 53 82   N.:...U.m...\\S.\n          00a5 - 0d a8 ab 77 a1 18 9c e3-d1 ef 58 c5 a9 07 43   ...w......X...C\n          00b4 - 02 b7 ec f8 dc 1f a1 4e-9f e8 3c c5 ff 5d f7   .......N..<..]."
+}

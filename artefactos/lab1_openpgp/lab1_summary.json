@@ -1,0 +1,15 @@
+{
+  "fpr_carlos": "17163393CD19842EC1DF121DA814F04A062897B3",
+  "fpr_elena": "0131EE2ECB17928CA60F73842969DBA2D3F9C957",
+  "t_ecc_gen_ms": 42.83,
+  "t_rsa_gen_ms": 214.58,
+  "t_encrypt_sign_ms": 16.54,
+  "t_decrypt_verify_ms": 15.72,
+  "plaintext_size_bytes": 784,
+  "openpgp_armor_size_bytes": 1260,
+  "integrity_verified": true,
+  "revocation_verified": true,
+  "wot_signature_output": "pub   ed25519 2026-11-20 [SC] [expires: 2027-11-20]\n      17163393CD19842EC1DF121DA814F04A062897B3\nuid           [  full  ] Dr. Carlos Mendoza (Direccion Medica) <cmendoza@hospital-us.es>\nsig 3        A814F04A062897B3 2026-11-20  [self-signature]\nsig          2969DBA2D3F9C957 2026-11-20  Dra. Elena Vazquez (Laboratorio Genetica) <evazquez@hospital-us.es>\nsub   cv25519 2026-11-20 [E] [expires: 2027-11-20]\nsig          A814F04A062897B3 2026-11-20  [self-signature]",
+  "verify_stderr_excerpt": "gpg: encrypted with cv25519 key, ID 8C31DDEDE8274B11, created 2026-11-20\n      \"Dra. Elena Vazquez (Laboratorio Genetica) <evazquez@hospital-us.es>\"\ngpg: Signature made Fri Nov 20 11:22:30 2026 CET\ngpg:                using EDDSA key 17163393CD19842EC1DF121DA814F04A062897B3\ngpg: Good signature from \"Dr. Carlos Mendoza (Direccion Medica) <cmendoza@hospital-us.es>\" [full]",
+  "packets_excerpt": "\ngpg: enabled compatibility flags:\ngpg: armor: BEGIN PGP MESSAGE\n# off=0 ctb=84 tag=1 hlen=2 plen=94\n:pubkey enc packet: version 3, algo 18, keyid 8C31DDEDE8274B11\n\tdata: [263 bits]\n\tdata: [392 bits]\ngpg: public key is 8C31DDEDE8274B11\n# off=96 ctb=d2 tag=18 hlen=2 plen=0 partial new-ctb\n:encrypted data packet:\n\tlength: unknown\n\tmdc_method: 2\ngpg: using subkey 8C31DDEDE8274B11 instead of primary key 2969DBA2D3F9C957\ngpg: encrypted with cv25519 key, ID 8C31DDEDE8274B11, created 2026-11-20\n      \"Dra. Elena Vazquez (Laboratorio Genetica) <evazquez@hospital-us.es>\"\ngpg: public key encrypted data: good DEK\ngpg: AES256.CFB encrypted data\n# off=117 ctb=a3 tag=8 hlen=1 plen=0 indeterminate\n:compressed packet: algo=2\n# off=119 ctb=90 tag=4 hlen=2 plen=13\n:onepass_sig packet: keyid A814F04A062897B3\n\tversion 3, sigclass 0x00, digest 10, pubkey 22, last=1\n# off=134 ctb=ad tag=11 hlen=3 plen=821\n:literal data packet:\n\tmode b (62), created 1795170150, name=\"correo_clinico_confidencial.txt\",\n\traw data: 784 bytes\n# off=958 ctb=88 tag=2 hlen=2 plen=117\n:signature packet: algo 22, keyid A814F04A062897B3"
+}

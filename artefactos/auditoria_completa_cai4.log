@@ -1,0 +1,60 @@
+========================================================================================
+[LAB 1] INICIANDO LABORATORIO PRÁCTICO DE GNUPG (OpenPGP - RFC 4880 / RFC 9580)
+========================================================================================
+[1/6] Generando anillos de claves asimétricas (ECC Ed25519/Cv25519 y RSA-3072)...
+      -> Fingerprint Carlos (Emisor):   17163393CD19842EC1DF121DA814F04A062897B3
+      -> Fingerprint Elena (Receptora): 0131EE2ECB17928CA60F73842969DBA2D3F9C957
+      -> Tiempo gen. ECC (Ed25519/Cv25519): 42.83 ms vs RSA-3072: 214.58 ms
+[2/6] Exportando claves públicas ASCII-Armored y estableciendo Red de Confianza (Web of Trust)...
+[3/6] Construyendo Sobre Digital OpenPGP (Compresión ZLIB + Firma SHA-512 + Cifrado AES-256 + ECDH)...
+[4/6] Inspeccionando estructura interna de paquetes RFC 4880 (PKESK, SEIPD, One-Pass-Sig, Compressed, MDC)...
+[5/6] Descifrando Sobre Digital y verificando autenticidad e integridad en el receptor...
+[6/6] Simulando compromiso de clave privada y emitiendo Certificado de Revocación OpenPGP...
+      -> Integridad extremo a extremo verificada: True
+      -> Estado de clave tras importar certificado de revocación (pub:r:): Revocada=True
+[OK] LABORATORIO 1 (OpenPGP / GnuPG) COMPLETADO CON ÉXITO.
+
+========================================================================================
+[LAB 2] INICIANDO LABORATORIO PRÁCTICO DE S/MIME Y PKI X.509v3 (PKCS#7 / CMS)
+========================================================================================
+[1/5] Desplegando Jerarquía PKI X.509v3 (Root CA Hospitalaria y Certificados S/MIME)...
+      -> Jerarquía PKI X.509v3 y certificados S/MIME emitidos en 549.29 ms
+[2/5] Firmando digitalmente (SHA-256) y cifrando en Sobre Digital S/MIME CMS (AES-256-CBC)...
+[3/5] Extrayendo estructura ASN.1 del Sobre Digital PKCS#7/CMS (EnvelopedData & SignedData)...
+[4/5] Descifrando Sobre Digital con clave privada de Elena y validando firma contra Root CA...
+[5/5] Revocando certificado X.509 de Carlos en la CA y verificando rechazo inmediato por CRL...
+      -> Verificación S/MIME previa a revocación: CMS Verification successful
+      -> Bloqueo tras revocación por CRL X.509:   True (8010018A897F0000:error:17000064:CMS routines:cms_signerinfo_verify_cert:certificate verify error:crypto/cms/cms_smime.c:329:Verify error: certificate revoked)
+[OK] LABORATORIO 2 (S/MIME & PKI X.509v3) COMPLETADO CON ÉXITO.
+
+========================================================================================
+[LAB 3] INICIANDO AUDITORÍA RED TEAM / BLUE TEAM SOBRE OPENPGP Y S/MIME
+========================================================================================
+[1/4] Auditoría 3.1: Sniffing en tránsito SMTP, Entropía de Shannon y Fuga de Cabeceras...
+      -> Entropía Texto Plano: 5.356 bits/byte (Fugas cuerpo=2/3)
+      -> Entropía OpenPGP Bin: 7.770 bits/byte (Fugas cuerpo=0/3)
+      -> Entropía S/MIME DER:  7.948 bits/byte (Fugas cuerpo=0/3)
+[2/4] Auditoría 3.2: Ataque de Suplantación (Key Spoofing) por Mallory contra Web of Trust...
+      -> Bloqueo de clave suplantada no firmada en Web of Trust (--trust-model pgp): True
+[3/4] Auditoría 3.3: Simulación de Ataque de Maleabilidad (Bit-Flipping / EFAIL) y Detección MDC...
+      -> Detección y aborto por paquete MDC (Tag 19 SEIPD) ante modificación de 1 byte: True
+[4/4] Auditoría 3.4: Evasión de Gateway por Malware Cifrado y Mitigación Endpoint (ClamAV Hook)...
+      -> Detección en Gateway SMTP Perimetral (tráfico cifrado): False (Evasión del 100%)
+      -> Detección en Hook Post-Descifrado Endpoint (ClamAV):    True (Amenaza neutralizada)
+[OK] LABORATORIO 3 (Auditoría Red Team & Defensas Blue Team) COMPLETADO CON ÉXITO.
+
+========================================================================================
+[LAB 4] EJECUTANDO BENCHMARKING CRIPTOGRÁFICO Y GENERANDO EVIDENCIAS VISUALES
+========================================================================================
+[1/2] Midiendo tiempos de Firma+Cifrado, Descifrado+Verificación y Overhead (OpenPGP vs S/MIME)...
+      -> [  10 KB] OpenPGP: Enc=  5.67ms Dec=  6.75ms | S/MIME: Enc= 12.97ms Dec= 10.43ms
+      -> [ 100 KB] OpenPGP: Enc=  7.17ms Dec= 12.27ms | S/MIME: Enc= 18.77ms Dec= 19.23ms
+      -> [1000 KB] OpenPGP: Enc= 17.90ms Dec= 10.69ms | S/MIME: Enc= 19.26ms Dec= 22.57ms
+      -> [5000 KB] OpenPGP: Enc= 25.46ms Dec= 15.99ms | S/MIME: Enc= 47.63ms Dec= 58.58ms
+[2/2] Generando gráficos y paneles de evidencia forense en 'evidencias/'...
+[OK] LABORATORIO 4 Y EVIDENCIAS VISUALES GENERADAS CON ÉXITO.
+
+========================================================================================
+[ÉXITO TOTAL] SUITE COMPLETA CAI-4 EJECUTADA Y VERIFICADA.
+Resumen consolidado guardado en: /home/thespace81/Documentos/SSII/CAI4/ST-3-CAI4/artefactos/resultados_laboratorio_cai4.json
+========================================================================================

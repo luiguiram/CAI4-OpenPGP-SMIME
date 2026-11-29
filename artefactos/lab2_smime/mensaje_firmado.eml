@@ -1,0 +1,71 @@
+MIME-Version: 1.0
+Content-Type: multipart/signed; protocol="application/pkcs7-signature"; micalg="sha-256"; boundary="----7EA8C7F262E0883BF90A0047AEA0E567"
+
+This is an S/MIME signed message
+
+------7EA8C7F262E0883BF90A0047AEA0E567
+Content-Type: text/plain; charset=UTF-8
+From: Dr. Carlos Mendoza <cmendoza@hospital-us.es>
+To: Dra. Elena Vazquez <evazquez@hospital-us.es>
+Subject: [S/MIME-CORPORATIVO] Autorizacion Quirurgica y Prescripcion Electronica
+
+Estimada Dra. Vázquez,
+
+Por medio del presente mensaje protegido bajo estándar industrial S/MIME (CMS/PKCS#7),
+con certificado X.509v3 emitido por la Autoridad de Certificación del Hospital Universitario,
+se autoriza el protocolo de inmunoterapia personalizada para el expediente EXP-2026-99482.
+
+Firmado digitalmente con garantía de Integridad, Autenticación y No Repudio.
+Dr. Carlos Mendoza (Colegiado N.º 41-09823).
+
+------7EA8C7F262E0883BF90A0047AEA0E567
+Content-Type: application/pkcs7-signature; name="smime.p7s"
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="smime.p7s"
+
+MIIIBgYJKoZIhvcNAQcCoIIH9zCCB/MCAQExDTALBglghkgBZQMEAgEwCwYJKoZI
+hvcNAQcBoIIFAjCCBP4wggNmoAMCAQICAhAAMA0GCSqGSIb3DQEBCwUAMGsxCzAJ
+BgNVBAYTAkVTMRAwDgYDVQQIDAdTZXZpbGxhMSIwIAYDVQQKDBlIb3NwaXRhbCBV
+bml2ZXJzaXRhcmlvIFVTMSYwJAYDVQQDDB1Ib3NwaXRhbCBVUyBDb3Jwb3JhdGUg
+Um9vdCBDQTAeFw0yNjExMjAxMDIyMzBaFw0yNzExMjAxMDIyMzBaMIGkMQswCQYD
+VQQGEwJFUzEQMA4GA1UECAwHU2V2aWxsYTEiMCAGA1UECgwZSG9zcGl0YWwgVW5p
+dmVyc2l0YXJpbyBVUzEaMBgGA1UECwwRU2VndXJpZGFkIENsaW5pY2ExGzAZBgNV
+BAMMEkRyLiBDYXJsb3MgTWVuZG96YTEmMCQGCSqGSIb3DQEJARYXY21lbmRvemFA
+aG9zcGl0YWwtdXMuZXMwggGiMA0GCSqGSIb3DQEBAQUAA4IBjwAwggGKAoIBgQDF
+RK6gFWHB3kzdWd0WEw5hLSw16LhqkvypkAT8o5jEh9lUvbLPZwx1764fmgT/p3j3
+OCvR+HDqkIvOGlQfpdTXj8mMnCnFcb+r9Ez/FwrZ10+Pg6kI5gUi0JLJgYOb3/4J
+lt5ILgBISzhUSxYBZVpjCb1dDZbApNKnxf5UdMMbA6naDr8rlO/9QgJEflDeLkmx
+8NiohVDPdqooKGqqEuhL+lyBgRRNNgIcn/tHCREXnE2CncrpYCt14ncNtcMIB3Lq
+wtyuUPNoNxOqgM0lo01WW7IJVaOJtntG0aUasl11x5lBRxN2/CLonrgorbBNnVJe
+YqE18j3/QaI3b8+cCEBYx2UtPT9I4H1SfsAF1KBX60JqI90K+pcjeFwi6GfKKDsH
+7u9XTkk7qje4M2E6Y+mj0NpLkcxk8gblvauURPxOug93SSvV2KxRSCjQyADpyp7T
+jqW88nyPgEeNSr4BBhYu4d0iTO9HqCM7Rlo7405+JWDC7qZetw0xDu+LwJlJGkcC
+AwEAAaNyMHAwCQYDVR0TBAIwADAOBgNVHQ8BAf8EBAMCBPAwEwYDVR0lBAwwCgYI
+KwYBBQUHAwQwHQYDVR0OBBYEFHR2Rlpc3Xd3A+00DMl1NtXMg7qoMB8GA1UdIwQY
+MBaAFMySIx7TxvYB7iRGt0LH9vp/UXc8MA0GCSqGSIb3DQEBCwUAA4IBgQA7IKZO
+0hc8OaQT3g2g2/iQP6j+JY5+UirmC1FJVjR4cL2/zvw3dZ6H7bdGSbleI7dPyxJ7
+r8yLJ1kCNHixGRzceQ76+zbPgSlkamR+eE6h0A5ym+udf7vakxxZuNB+nvW8lddL
+WLTFAVs8NRt9iv+3JmiXIt+bu8rjWjhHdN7SmaeCfhzAnaqsCyqVOLnbNuDNwg8Q
++B7+TzmDFJgAB3KomK3zK7MAv6eWW/rIuQAJtwcpX3PjZoFrAgvxMY1+FIoKM6WX
+gSLdTtofN9hEDK/YhntxjDyleajoLRJtMmzhNqfhmKzGLuyz54E6HKd5d9LQGOBE
+T/A0OkOgPKy44M3XtDyXkDSNr0CQSNuUfKwIPARs5rKXxGgD4vYbc0x/zjiJ1zeU
+W1B+WBX1d20jgNKz5Ht/xPyPbcTiXDVkqZmMvgKhMzSgziahzjKyJW6dA0WoZJs3
+XNpq2tFjWlUgHs1+xB7fd4Q3+LBCyvfGuDmWk+7CgiCn2ldI2wfWGQRtRCkxggLK
+MIICxgIBATBxMGsxCzAJBgNVBAYTAkVTMRAwDgYDVQQIDAdTZXZpbGxhMSIwIAYD
+VQQKDBlIb3NwaXRhbCBVbml2ZXJzaXRhcmlvIFVTMSYwJAYDVQQDDB1Ib3NwaXRh
+bCBVUyBDb3Jwb3JhdGUgUm9vdCBDQQICEAAwCwYJYIZIAWUDBAIBoIGtMBgGCSqG
+SIb3DQEJAzELBgkqhkiG9w0BBwEwHAYJKoZIhvcNAQkFMQ8XDTI2MTEyMDEwMjIz
+MFowLwYJKoZIhvcNAQkEMSIEIKJJPVXdbIJFhGw7JiuCysN0y5VuOBo25ea0wDDG
+aZCdMEIGCSqGSIb3DQEJDzE1MDMwCwYJYIZIAWUDBAEqMAsGCWCGSAFlAwQBFjAL
+BglghkgBZQMEAQIwCgYIKoZIhvcNAwcwDQYJKoZIhvcNAQEBBQAEggGAGEEnlYHd
+lEg2QGQXB1LXZYwn9ltK/crz7VJ/471JocOZoJPQ4Ca/mf+X5y13pl+XGRN2XKH9
+Yu/f7TbYMe1EtlIJk7bUoKYQzi7lqbdg93mS0zcXNQPEROIQEtybTGp+gxy/ueqo
+SQiCcab1d9LfLzgVKfy0KOZX3oU+OdeYTz7Xv9BGfArX4S1GOicnSPiWtNEOLSpj
++QW1aayD+9pI5CFjdlC3i4EKR7ulL9Q/OZpjivb2hwuE8Pc81VQ0dEvD/O0lM9SW
+Tu9C0StT3R+yI6Yk5zFEj43p6PdWeFjYq6/oxPwxeOrNBu02JY2LZr5bXsdjZ9d+
+S7C4AhS3P9bBExqPhO4zdDFlNqmbhNXY/C7tdwEZytVvHxscGf2cnNC4dxJkOJUF
+VmNQaefQIFMbxUqanYGnlnv9yZ0UF/ep0jM7ejbYQrCjewNStvTxykBdEdHRVVHq
+WpoHPDjiS3FOtsjg9wyv++f3JVzFMczjUfWkNOX3VSPrnv45OYJZUptn
+
+------7EA8C7F262E0883BF90A0047AEA0E567--
+

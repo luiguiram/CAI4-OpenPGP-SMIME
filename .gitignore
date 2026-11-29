@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+_temp_*.html
+
+# Claves efímeras, keyrings y bases de datos locales regeneradas por el laboratorio
+artefactos/lab1_openpgp/keyring_*/
+artefactos/lab2_smime/*.key
+artefactos/lab2_smime/ca_db/
+artefactos/lab3_redteam/keyring_*/
+artefactos/lab3_redteam/*.bin
+artefactos/lab3_redteam/*.bin.asc
+artefactos/lab4_benchmark/*.key
+artefactos/lab4_benchmark/payload_*

@@ -1,0 +1,6 @@
+
+gpg: encrypted with cv25519 key, ID 8C31DDEDE8274B11, created 2026-11-20
+      "Dra. Elena Vazquez (Laboratorio Genetica) <evazquez@hospital-us.es>"
+gpg: Signature made Fri Nov 20 11:22:30 2026 CET
+gpg:                using EDDSA key 17163393CD19842EC1DF121DA814F04A062897B3
+gpg: Good signature from "Dr. Carlos Mendoza (Direccion Medica) <cmendoza@hospital-us.es>" [full]

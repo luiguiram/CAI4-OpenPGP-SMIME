@@ -1,0 +1,16 @@
+From: Dr. Carlos Mendoza <cmendoza@hospital-us.es>
+To: Dra. Elena Vazquez <evazquez@hospital-us.es>
+Subject: [CONFIDENCIAL-HIS] Resultados Biopsia Molecular Paciente ID-99482
+Date: Fri, 20 Nov 2026 10:15:00 +0100
+Content-Type: text/plain; charset=UTF-8
+
+Estimada Dra. Vázquez,
+
+Adjunto el dictamen genómico confidencial protegido conforme al Art. 18 CE y RGPD:
+- Paciente: EXP-2026-99482 (Unidad de Oncología Molecular)
+- Marcador detectado: Mutación EGFR Exón 19 (Sensibilidad alta a inhibidores tirosina quinasa)
+- Código de Integridad Muestra: SHA256:8f9d2a7b4c1e0a3f5d6b7c8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a
+
+Este correo viaja comprimido, firmado digitalmente (No Repudio) y cifrado con clave de sesión AES-256.
+Atentamente,
+Dr. Carlos Mendoza - Dirección Médica.

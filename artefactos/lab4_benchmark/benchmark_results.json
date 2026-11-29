@@ -1,0 +1,58 @@
+[
+  {
+    "size_kb": 10,
+    "orig_bytes": 10240,
+    "pgp_zlib_enc_ms": 5.67,
+    "pgp_zlib_dec_ms": 6.75,
+    "pgp_zlib_bytes": 691,
+    "pgp_nocomp_bytes": 14337,
+    "smime_enc_ms": 12.97,
+    "smime_dec_ms": 10.43,
+    "smime_bytes": 23781,
+    "pgp_zlib_ratio_pct": 6.7,
+    "pgp_nocomp_ratio_pct": 140.0,
+    "smime_ratio_pct": 232.2
+  },
+  {
+    "size_kb": 100,
+    "orig_bytes": 102400,
+    "pgp_zlib_enc_ms": 7.17,
+    "pgp_zlib_dec_ms": 12.27,
+    "pgp_zlib_bytes": 1244,
+    "pgp_nocomp_bytes": 139153,
+    "smime_enc_ms": 18.77,
+    "smime_dec_ms": 19.23,
+    "smime_bytes": 192810,
+    "pgp_zlib_ratio_pct": 1.2,
+    "pgp_nocomp_ratio_pct": 135.9,
+    "smime_ratio_pct": 188.3
+  },
+  {
+    "size_kb": 1000,
+    "orig_bytes": 1024000,
+    "pgp_zlib_enc_ms": 17.9,
+    "pgp_zlib_dec_ms": 10.69,
+    "pgp_zlib_bytes": 6330,
+    "pgp_nocomp_bytes": 1387287,
+    "smime_enc_ms": 19.26,
+    "smime_dec_ms": 22.57,
+    "smime_bytes": 1882810,
+    "pgp_zlib_ratio_pct": 0.6,
+    "pgp_nocomp_ratio_pct": 135.5,
+    "smime_ratio_pct": 183.9
+  },
+  {
+    "size_kb": 5000,
+    "orig_bytes": 5120000,
+    "pgp_zlib_enc_ms": 25.46,
+    "pgp_zlib_dec_ms": 15.99,
+    "pgp_zlib_bytes": 28800,
+    "pgp_nocomp_bytes": 6934550,
+    "smime_enc_ms": 47.63,
+    "smime_dec_ms": 58.58,
+    "smime_bytes": 9393909,
+    "pgp_zlib_ratio_pct": 0.6,
+    "pgp_nocomp_ratio_pct": 135.4,
+    "smime_ratio_pct": 183.5
+  }
+]

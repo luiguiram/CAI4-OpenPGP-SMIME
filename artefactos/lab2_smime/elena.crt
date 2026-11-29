@@ -1,0 +1,97 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number: 4097 (0x1001)
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C=ES, ST=Sevilla, O=Hospital Universitario US, CN=Hospital US Corporate Root CA
+        Validity
+            Not Before: Nov 20 10:22:30 2026 GMT
+            Not After : Nov 20 10:22:30 2027 GMT
+        Subject: C=ES, ST=Sevilla, O=Hospital Universitario US, OU=Seguridad Clinica, CN=Dra. Elena Vazquez/emailAddress=evazquez@hospital-us.es
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (3072 bit)
+                Modulus:
+                    ce:7a:ae:df:7e:a6:fb:82:28:8c:27:0c:da:db:18:90:
+                    4b:f2:76:5f:91:fd:cd:49:e5:68:c7:ad:14:2b:16:d8:
+                    06:eb:86:01:5d:ea:c3:0f:8f:9c:99:82:48:c4:f6:4a:
+                    c3:ec:ae:3a:29:0d:9c:93:92:27:8b:3f:66:40:4e:f8:
+                    f5:36:d5:9a:45:bf:bb:8b:e6:2e:74:c9:18:e4:81:0b:
+                    0e:1a:b8:59:6c:88:e2:b5:4b:90:e2:33:53:b6:66:ee:
+                    66:ef:c2:95:ee:fb:f0:be:4c:00:ed:bd:b1:11:c9:92:
+                    7f:17:aa:74:b0:f4:cc:9a:c9:d8:dc:03:ec:a6:f2:d0:
+                    f6:ec:a8:bd:43:10:29:b8:5f:58:fc:07:67:af:0a:28:
+                    21:bc:10:00:ea:50:a1:c8:93:6f:66:bc:be:8d:a2:64:
+                    2d:26:01:f7:d0:3a:e1:85:8d:72:8f:86:a5:a0:1b:0c:
+                    ae:86:44:78:b7:53:a9:08:ed:35:67:19:d8:24:b6:4b:
+                    24:f0:5d:75:2a:c8:64:98:ed:f4:09:b0:b6:d9:59:ea:
+                    72:f8:90:47:2b:52:f3:c4:f1:45:8b:b3:1a:f6:cb:12:
+                    fa:30:95:38:9d:3b:0f:7a:eb:01:14:7d:ba:22:20:d2:
+                    de:0f:b5:70:ba:d0:d0:14:0f:c0:2e:f9:fa:a2:f0:5d:
+                    08:1b:62:c4:d8:a3:76:a3:5e:02:75:f3:a4:93:30:bd:
+                    8e:22:a2:c0:3e:e1:a6:2c:7c:59:04:63:b0:1a:89:32:
+                    92:73:70:97:52:f1:5b:47:20:21:df:99:6a:c3:23:25:
+                    1b:06:67:33:86:65:34:0b:fd:47:92:08:95:c9:f8:8d:
+                    78:ef:c9:d8:85:55:87:ff:a9:de:49:29:d4:0c:4b:4c:
+                    f1:3e:bd:3c:79:2e:2a:15:9d:7c:c2:ab:03:8e:7f:13:
+                    58:15:a5:6f:55:24:e8:0c:cc:bd:d2:fd:04:11:dc:d6:
+                    b2:dc:02:d3:9b:b2:e3:fd:bf:1d:23:72:32:55:55:cd
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Basic Constraints: 
+                CA:FALSE
+            X509v3 Key Usage: critical
+                Digital Signature, Non Repudiation, Key Encipherment, Data Encipherment
+            X509v3 Extended Key Usage: 
+                E-mail Protection
+            X509v3 Subject Key Identifier: 
+                BC:4D:12:39:C4:5A:71:29:CE:8A:DD:1D:13:D0:29:C0:A0:51:02:F2
+            X509v3 Authority Key Identifier: 
+                CC:92:23:1E:D3:C6:F6:01:EE:24:46:B7:42:C7:F6:FA:7F:51:77:3C
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        43:15:1d:43:8f:30:1d:9f:2a:a8:3f:2c:7a:a5:c9:3d:a6:26:8e:96:b3:f5:f6:1a:
+        fc:be:81:88:64:88:dd:39:45:0a:0b:a1:7c:4f:df:9f:42:62:47:00:e2:e9:54:7d:
+        00:a8:14:fe:5a:a6:ee:43:c8:8b:1b:3b:ea:c9:5c:b7:04:13:aa:60:1d:96:41:50:
+        30:46:85:f2:ca:a7:cf:52:16:b5:e8:eb:27:74:63:96:07:ce:68:9b:a8:bc:cd:fa:
+        72:d4:f7:50:aa:b5:6e:66:d6:ca:7c:fc:83:23:86:87:a0:97:8f:9e:97:1c:b8:71:
+        06:e7:cd:19:75:fa:0b:9e:0e:6a:c9:d0:e2:cb:af:d4:ee:19:bc:18:89:37:da:d9:
+        96:69:53:6c:3a:6c:88:1e:a6:d6:bf:99:46:43:05:ed:3e:1c:93:1c:16:23:44:46:
+        f8:3c:8a:c5:e6:82:55:21:63:76:43:06:c4:14:d1:91:44:4e:16:d6:25:4b:4e:d0:
+        08:f3:18:6e:c8:32:0f:c1:88:08:3d:83:e9:d3:d0:df:80:00:3a:7f:54:bd:7e:12:
+        0e:f7:8e:69:ba:7b:5c:86:6b:63:ae:45:81:9b:21:4b:3e:4b:59:b1:13:0c:a4:aa:
+        16:3b:cb:5f:26:f4:2f:b9:8e:85:f1:cd:0d:2d:fb:fd:65:ce:f7:71:d8:30:4c:0d:
+        69:f4:26:e3:69:b2:17:4c:ad:be:5b:36:da:b0:bf:2d:0e:45:6b:3f:3e:1b:be:01:
+        6c:a8:12:03:25:8a:7d:8f:bf:47:28:8a:66:6f:d7:f4:4a:17:0c:7a:05:78:c4:76:
+        02:fb:25:f4:9b:e2:0c:f5:b2:5d:f9:fd:96:6f:00:cb:19:0d:e6:37:bb:cf:07:db:
+        52:b1:03:65:53:8e:31:a1:1b:04:03:6e:da:ac:ee:95:45:76:6e:70:1f:31:04:d6:
+        2d:02:c0:2c:a9:89:2a:72:ab:83:0e:05:9f:cf:bd:10:d6:0a:f4:a2:c6:dc:cb:9d
+-----BEGIN CERTIFICATE-----
+MIIE/jCCA2agAwIBAgICEAEwDQYJKoZIhvcNAQELBQAwazELMAkGA1UEBhMCRVMx
+EDAOBgNVBAgMB1NldmlsbGExIjAgBgNVBAoMGUhvc3BpdGFsIFVuaXZlcnNpdGFy
+aW8gVVMxJjAkBgNVBAMMHUhvc3BpdGFsIFVTIENvcnBvcmF0ZSBSb290IENBMB4X
+DTI2MTEyMDEwMjIzMFoXDTI3MTEyMDEwMjIzMFowgaQxCzAJBgNVBAYTAkVTMRAw
+DgYDVQQIDAdTZXZpbGxhMSIwIAYDVQQKDBlIb3NwaXRhbCBVbml2ZXJzaXRhcmlv
+IFVTMRowGAYDVQQLDBFTZWd1cmlkYWQgQ2xpbmljYTEbMBkGA1UEAwwSRHJhLiBF
+bGVuYSBWYXpxdWV6MSYwJAYJKoZIhvcNAQkBFhdldmF6cXVlekBob3NwaXRhbC11
+cy5lczCCAaIwDQYJKoZIhvcNAQEBBQADggGPADCCAYoCggGBAM56rt9+pvuCKIwn
+DNrbGJBL8nZfkf3NSeVox60UKxbYBuuGAV3qww+PnJmCSMT2SsPsrjopDZyTkieL
+P2ZATvj1NtWaRb+7i+YudMkY5IELDhq4WWyI4rVLkOIzU7Zm7mbvwpXu+/C+TADt
+vbERyZJ/F6p0sPTMmsnY3APspvLQ9uyovUMQKbhfWPwHZ68KKCG8EADqUKHIk29m
+vL6NomQtJgH30DrhhY1yj4aloBsMroZEeLdTqQjtNWcZ2CS2SyTwXXUqyGSY7fQJ
+sLbZWepy+JBHK1LzxPFFi7Ma9ssS+jCVOJ07D3rrARR9uiIg0t4PtXC60NAUD8Au
++fqi8F0IG2LE2KN2o14CdfOkkzC9jiKiwD7hpix8WQRjsBqJMpJzcJdS8VtHICHf
+mWrDIyUbBmczhmU0C/1HkgiVyfiNeO/J2IVVh/+p3kkp1AxLTPE+vTx5LioVnXzC
+qwOOfxNYFaVvVSToDMy90v0EEdzWstwC05uy4/2/HSNyMlVVzQIDAQABo3IwcDAJ
+BgNVHRMEAjAAMA4GA1UdDwEB/wQEAwIE8DATBgNVHSUEDDAKBggrBgEFBQcDBDAd
+BgNVHQ4EFgQUvE0SOcRacSnOit0dE9ApwKBRAvIwHwYDVR0jBBgwFoAUzJIjHtPG
+9gHuJEa3Qsf2+n9RdzwwDQYJKoZIhvcNAQELBQADggGBAEMVHUOPMB2fKqg/LHql
+yT2mJo6Ws/X2Gvy+gYhkiN05RQoLoXxP359CYkcA4ulUfQCoFP5apu5DyIsbO+rJ
+XLcEE6pgHZZBUDBGhfLKp89SFrXo6yd0Y5YHzmibqLzN+nLU91CqtW5m1sp8/IMj
+hoegl4+elxy4cQbnzRl1+gueDmrJ0OLLr9TuGbwYiTfa2ZZpU2w6bIgepta/mUZD
+Be0+HJMcFiNERvg8isXmglUhY3ZDBsQU0ZFEThbWJUtO0AjzGG7IMg/BiAg9g+nT
+0N+AADp/VL1+Eg73jmm6e1yGa2OuRYGbIUs+S1mxEwykqhY7y18m9C+5joXxzQ0t
++/1lzvdx2DBMDWn0JuNpshdMrb5bNtqwvy0ORWs/Phu+AWyoEgMlin2Pv0coimZv
+1/RKFwx6BXjEdgL7JfSb4gz1sl35/ZZvAMsZDeY3u88H21KxA2VTjjGhGwQDbtqs
+7pVFdm5wHzEE1i0CwCypiSpyq4MOBZ/PvRDWCvSixtzLnQ==
+-----END CERTIFICATE-----
