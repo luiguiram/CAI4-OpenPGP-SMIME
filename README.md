@@ -24,7 +24,7 @@ Este repositorio contiene el trabajo práctico, la auditoría de seguridad Red T
 | `ST-3-CAI4-Informe.pdf` / `ST-3-CAI4-Informe.md` | **Informe Técnico Principal** (**9 páginas A4**, dentro del límite normativo de 15 páginas para revisión por pares del Cluster). Desarrolla los fundamentos del Sobre Digital, el marco legal español/europeo (Art. 18 CE, Art. 197.1 CP, RGPD y ENS), la ejecución de los 4 laboratorios, el análisis crítico de vulnerabilidades y la matriz de decisión para el CISO. |
 | `ST-3-CAI4-Presentacion.pdf` / `ST-3-CAI4-Presentacion.html` | **Presentación Oficial para Exposición en Clase** en formato panorámico 16:9 (**10 diapositivas**) con escaleta de ponentes y métricas clave de los experimentos. |
 | `ST-3-CAI4-Anexos.pdf` / `ST-3-CAI4-Anexos.md` | **Anexos de Referencia Técnica** (separados del documento principal conforme a la normativa de la CAI-4) con la traza completa de ejecución y los volcados íntegros de paquetes RFC 4880 (`gpg --list-packets -vv`) y estructuras ASN.1 CMS (`openssl cms -cmsout -print`). |
-| `EMAIL_VISTO_BUENO_PROFESOR.md` | Borrador del correo electrónico enviado al profesor de teoría solicitando el visto bueno de la temática y alcance práctico. |
+| `ST-3-CAI4.zip` | **Paquete Comprimido Oficial de Entrega** generado dentro de `ST-3-CAI4/` (contiene informes, presentación, anexos, scripts de laboratorio, evidencias PNG y artefactos limpios, excluyendo `.git/`, cachés, claves privadas efímeras, binarios EICAR y payloads temporales de benchmark). |
 
 ### 2. Laboratorio Práctico Automatizado (`laboratorio/`)
 
@@ -126,4 +126,18 @@ python3 laboratorio/04_benchmark_y_evidencias.py
 ```bash
 python3 generate_pdf.py
 python3 generate_presentation.py
+```
+
+* **Regenerar el paquete comprimido oficial `ST-3-CAI4/ST-3-CAI4.zip`** (ejecutar desde el directorio padre `CAI4/` para incluir la carpeta raíz `ST-3-CAI4/` limpia):
+
+```bash
+cd ..
+rm -f ST-3-CAI4/ST-3-CAI4.zip
+zip -r ST-3-CAI4/ST-3-CAI4.zip ST-3-CAI4 \
+  -x "ST-3-CAI4/.git/*" "ST-3-CAI4/ST-3-CAI4.zip" "*/__pycache__/*" "*.pyc" \
+     "ST-3-CAI4/_temp_*.html" "ST-3-CAI4/artefactos/lab1_openpgp/keyring_*/*" \
+     "ST-3-CAI4/artefactos/lab2_smime/*.key" "ST-3-CAI4/artefactos/lab2_smime/ca_db/*" \
+     "ST-3-CAI4/artefactos/lab3_redteam/keyring_*/*" "ST-3-CAI4/artefactos/lab3_redteam/*.bin" \
+     "ST-3-CAI4/artefactos/lab3_redteam/*.bin.asc" "ST-3-CAI4/artefactos/lab4_benchmark/*.key" \
+     "ST-3-CAI4/artefactos/lab4_benchmark/payload_*"
 ```
