@@ -17,6 +17,70 @@ Este repositorio contiene el trabajo práctico, la auditoría de seguridad Red T
 
 ## Estructura del Repositorio y Descripción de Cada Componente
 
+```text
+ST-3-CAI4/
+├── .gitignore
+├── README.md
+├── ST-3-CAI4-Anexos.md
+├── ST-3-CAI4-Anexos.pdf
+├── ST-3-CAI4-Informe.md
+├── ST-3-CAI4-Informe.pdf
+├── ST-3-CAI4-Presentacion.html
+├── ST-3-CAI4-Presentacion.pdf
+├── ST-3-CAI4.zip
+├── generate_pdf.py
+├── generate_presentation.py
+├── artefactos/
+│   ├── auditoria_completa_cai4.log
+│   ├── resultados_laboratorio_cai4.json
+│   ├── lab1_openpgp/
+│   │   ├── carlos_pubkey.asc
+│   │   ├── carlos_revocation_cert.asc
+│   │   ├── correo_clinico_confidencial.txt
+│   │   ├── correo_clinico_confidencial.txt.asc
+│   │   ├── correo_descifrado_elena.txt
+│   │   ├── elena_pubkey.asc
+│   │   ├── lab1_summary.json
+│   │   ├── rfc4880_packets_dump.txt
+│   │   └── verificacion_elena.log
+│   ├── lab2_smime/
+│   │   ├── ca_with_crl.pem
+│   │   ├── carlos.crt
+│   │   ├── carlos.csr
+│   │   ├── cms_asn1_structure.txt
+│   │   ├── elena.crt
+│   │   ├── elena.csr
+│   │   ├── hospital_root.crl
+│   │   ├── lab2_summary.json
+│   │   ├── mensaje_descifrado_firmado.eml
+│   │   ├── mensaje_firmado.eml
+│   │   ├── mensaje_smime_original.txt
+│   │   ├── mensaje_verificado_final.txt
+│   │   ├── openssl_smime.cnf
+│   │   ├── root_ca.crt
+│   │   └── sobre_digital_smime.eml
+│   ├── lab3_redteam/
+│   │   ├── correo_clinico_confidencial.gpg
+│   │   ├── correo_manipulado_efail.gpg
+│   │   ├── lab3_summary.json
+│   │   ├── mallory_spoofed_carlos.asc
+│   │   └── sobre_digital_smime.der
+│   └── lab4_benchmark/
+│       ├── bench_signer.crt
+│       ├── bench_signer.csr
+│       └── benchmark_results.json
+├── evidencias/
+│   ├── evidencia_1_benchmark_openpgp_vs_smime.png
+│   ├── evidencia_2_diseccion_paquetes_rfc4880_cms.png
+│   └── evidencia_3_auditoria_redteam_efail_clamav.png
+└── laboratorio/
+    ├── 01_openpgp_gnupg_lab.py
+    ├── 02_smime_pki_lab.py
+    ├── 03_redteam_auditoria_ataques.py
+    ├── 04_benchmark_y_evidencias.py
+    └── run_all_tests.py
+```
+
 ### 1. Documentación Oficial y Presentación
 
 | Archivo | Descripción |
